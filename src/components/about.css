@@ -1,0 +1,66 @@
+.about {
+  min-height: 100vh;
+  padding:40px 40px 60px 40px;
+  background: linear-gradient(135deg, #f6f9fc, #e9f1f7);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.grid-about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.img {
+  position: relative;
+}
+
+.img img {
+  width: 100%;
+  height: 580px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+  transition: transform 0.4s ease;
+}
+
+.img img:hover {
+  transform: scale(1.03);
+}
+
+.about-content {
+  margin-top: 30px;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.about-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #1b2a41;
+}
+
+.about-content p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #555;
+}
+
+@media (max-width: 900px) {
+  .grid-about {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .img img {
+    height: 300px;
+  }
+
+  .about-content {
+    padding: 30px;
+  }
+}

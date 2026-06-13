@@ -1,0 +1,56 @@
+.tours-page {
+    min-height: 100vh;
+  padding: 0px 40px 60ps 40px;
+  margin-top: 70px;
+  text-align: center;
+}
+
+.title {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.tour-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.tour-card {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding-bottom: 20px;
+  background: white;
+}
+
+.tour-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.tour-card h2 {
+  margin: 15px 0 10px;
+}
+
+.tour-card p {
+  padding: 0 15px;
+  color: #555;
+}
+
+.btn {
+   margin-bottom: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #fa7cff, #70c6ff);
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover{
+  transform: scale(1.05);
+} 
